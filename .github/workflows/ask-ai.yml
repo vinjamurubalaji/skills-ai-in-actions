@@ -1,6 +1,6 @@
 name: Ask AI
 on: workflow_dispatch
-permissions: read
+permissions: read-all
 jobs:
   ask-ai:
     runs-on: ubuntu-latest
